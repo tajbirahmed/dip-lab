@@ -1,0 +1,4 @@
+Mean Intensity        : 18.68
+Standard Deviation    : 65.92
+Histogram (16 bins)   : 60763 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4773
+Edge Density          : 0.1079
